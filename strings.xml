@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Auto App Switcher</string>
+    <string name="accessibility_desc">Auto App Switcher memakai layanan ini hanya untuk membuka dan berpindah antar aplikasi pilihan Anda sesuai jadwal putaran. Layanan ini tidak membaca layar atau data Anda.</string>
+</resources>
